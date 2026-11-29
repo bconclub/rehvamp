@@ -11,6 +11,9 @@ import { useContent } from "../store";
 import { IMG } from "../images";
 
 const VIMEO_ID = "1200983875";
+// Ishita: cut the video at "let's break the scroll together" (drops the
+// Heal · Grow · Inspire ending that follows at 2:56.7).
+const VIMEO_END = 176.6;
 
 const BE_THE_CHANGE = [
   {
@@ -249,6 +252,7 @@ export default function Home() {
             <div className="rounded-3xl bg-purple-100/20 p-1 shadow-[0_24px_70px_rgba(28,6,64,0.45),0_0_38px_rgba(184,100,255,0.55)] ring-2 ring-purple-200/55">
               <VimeoPlayer
                 id={VIMEO_ID}
+                end={VIMEO_END}
                 poster={IMG.home.doomScrollingCover}
                 className="aspect-[9/16] rounded-[1.35rem] shadow-card"
               />
@@ -259,6 +263,7 @@ export default function Home() {
             <div className="rounded-3xl bg-purple-100/20 p-1 shadow-[0_24px_70px_rgba(28,6,64,0.45),0_0_38px_rgba(184,100,255,0.55)] ring-2 ring-purple-200/55">
               <VimeoPlayer
                 id={VIMEO_ID}
+                end={VIMEO_END}
                 poster={IMG.home.togetherThumbnail}
                 className="aspect-video rounded-[1.35rem] shadow-card"
               />

@@ -12,10 +12,12 @@ export default function VimeoPlayer({
   id,
   className = "",
   poster,
+  end,
 }: {
   id: string;
   className?: string;
   poster?: string;
+  end?: number; // seconds: treat the clip as ending here (cuts off the tail)
 }) {
   const iframeRef = useRef<HTMLIFrameElement>(null);
   const playerRef = useRef<Player | null>(null);
@@ -50,11 +52,11 @@ export default function VimeoPlayer({
             player.getCurrentTime(),
             player.getDuration(),
           ]);
-          if (dur && dur - t <= 0.6) reset();
+          if (end ? t >= end - 0.05 : dur && dur - t <= 0.6) reset();
         } catch {
           /* ignore */
         }
-      }, 200);
+      }, 50);
     };
 
     const onPlay = () => {
