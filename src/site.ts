@@ -16,7 +16,10 @@ export const SITE = {
   },
 };
 
-export const NAV = [
+type NavLink = { label: string; to: string };
+type NavItem = NavLink & { children?: (NavLink & { sub?: NavLink[] })[] };
+
+export const NAV: NavItem[] = [
   { label: "Home", to: "/" },
   { label: "About Us", to: "/about" },
   { label: "Get Involved", to: "/get-involved" },
@@ -25,11 +28,6 @@ export const NAV = [
     to: "/programs",
     children: [
       { label: "Save Gaza's Children", to: "/save-gazas-children" },
-      {
-        label: "Digital Well-Being Challenge",
-        to: "/challenge",
-        sub: [{ label: "Phase 1: Heal", to: "/challenge/phase-1-heal" }],
-      },
       { label: "Emergency Exit Guidance", to: "/emergency-exit-guidance" },
     ],
   },

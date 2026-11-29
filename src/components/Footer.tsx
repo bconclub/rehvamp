@@ -15,8 +15,8 @@ export default function Footer() {
             Together, we REHVAMP the future
           </h2>
           <p className="mx-auto mt-4 max-w-xl text-white/85">
-            Every contribution helps a child heal, grow and inspire. Join us as
-            a donor, volunteer or partner today.
+            Every contribution opens up a world of possibilities for a child.
+            Join us as a donor, volunteer or partner today.
           </p>
           <div className="mt-7 flex flex-wrap justify-center gap-3">
             <Link to="/get-involved" className="btn-green">

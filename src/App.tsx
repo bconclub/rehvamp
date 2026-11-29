@@ -1,4 +1,4 @@
-import { Routes, Route, useLocation } from "react-router-dom";
+import { Routes, Route, Navigate, useLocation } from "react-router-dom";
 import { AnimatePresence } from "framer-motion";
 import Layout from "./components/Layout";
 import SmoothScroll from "./components/SmoothScroll";
@@ -7,8 +7,6 @@ import About from "./pages/About";
 import GetInvolved from "./pages/GetInvolved";
 import Contact from "./pages/Contact";
 import SaveGaza from "./pages/SaveGaza";
-import Challenge from "./pages/Challenge";
-import PhaseHeal from "./pages/PhaseHeal";
 import EmergencyExit from "./pages/EmergencyExit";
 import EmergencyExitLog from "./pages/EmergencyExitLog";
 import Blog from "./pages/Blog";
@@ -30,8 +28,10 @@ export default function App() {
           <Route path="/get-involved" element={<GetInvolved />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/save-gazas-children" element={<SaveGaza />} />
-          <Route path="/challenge" element={<Challenge />} />
-          <Route path="/challenge/phase-1-heal" element={<PhaseHeal />} />
+          {/* The 3-Month Digital Well-Being Challenge was taken off the site at the client's request (Nov 2026).
+              Its pages stay in src/pages/Challenge.tsx and PhaseHeal.tsx, and the announcement bar in
+              components/AnnouncementBar.tsx; old links land on the home page. */}
+          <Route path="/challenge/*" element={<Navigate to="/" replace />} />
           <Route path="/emergency-exit-guidance" element={<EmergencyExit />} />
           <Route path="/emergency-exit-guidance/log" element={<EmergencyExitLog />} />
           <Route path="/blog" element={<Blog />} />

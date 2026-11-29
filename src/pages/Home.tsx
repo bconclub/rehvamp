@@ -55,15 +55,19 @@ export default function Home() {
         />
       </section>
 
-      {/* 2 - HEAL GROW INSPIRE heading band */}
+      {/* 2 - INSPIRING A WORLD OF POSSIBILITIES heading band (client copy, Nov 2026) */}
       <section className="bg-purple-50">
         <div className="container-x py-16 text-center md:py-24">
           <Reveal>
-            <h1 className="display-xl text-purple">HEAL GROW INSPIRE</h1>
+            <h1 className="display-xl text-purple">
+              INSPIRING A WORLD
+              <br />
+              OF POSSIBILITIES
+            </h1>
             <p className="mx-auto mt-6 max-w-2xl text-lg text-body">
               At REHVAMP Foundation, we create safe, supportive and empowering
-              environments where children and young people can Heal • Grow •
-              Inspire.
+              environments where children and young people can realise their
+              full potential.
             </p>
           </Reveal>
         </div>
@@ -128,11 +132,13 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 4 - Healing Begins with Care */}
+      {/* 4 - Every Child Deserves a World of Possibilities (client copy, Nov 2026) */}
       <section className="bg-purple-50 pb-20">
         <div className="container-x grid gap-10 lg:grid-cols-[0.9fr_1.1fr]">
           <Reveal>
-            <h2 className="display-lg text-purple">Healing Begins with Care</h2>
+            <h2 className="display-lg text-purple">
+              Every Child Deserves a World of Possibilities
+            </h2>
           </Reveal>
           <Reveal delay={0.1}>
             <div className="space-y-4 text-lg text-body">
@@ -141,13 +147,14 @@ export default function Home() {
                 empowering environments for children and young people.
               </p>
               <p>
-                We believe that every child deserves the opportunity to heal from
-                challenges, grow with confidence, and inspire change in the world.
+                We believe that no child's future should be defined by their
+                circumstances. Every child deserves access to care, education,
+                protection and opportunities to realise their full potential.
               </p>
               <p>
-                Through compassion, care and community-driven initiatives, we are
-                committed to helping children and young people unlock their full
-                potential, where they Heal • Grow • Inspire.
+                Through compassion, advocacy and community-driven initiatives, we
+                work to remove barriers, strengthen resilience and empower the
+                next generation to build brighter futures.
               </p>
             </div>
           </Reveal>
@@ -260,8 +267,8 @@ export default function Home() {
 
           <Reveal className="mt-14 text-center">
             <p className="mb-6 text-lg text-white/70">Ready to make a difference?</p>
-            <Link to="/challenge" className="btn-green">
-              Take the Challenge <Arrow className="h-4 w-4" />
+            <Link to="/get-involved" className="btn-green">
+              Get Involved <Arrow className="h-4 w-4" />
             </Link>
           </Reveal>
         </div>
