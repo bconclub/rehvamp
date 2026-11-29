@@ -115,7 +115,7 @@ const TERMS: Doc = {
         { p: "RehVamp Foundation is a registered Charitable Incorporated Organisation (CIO) in England and Wales, founded by Ishita Gupta. We are committed to creating safe, supportive and empowering environments for children and young people." },
         { p: "Our mission focuses on advancing health, education and wellbeing through four key pillars:" },
         { list: ["Healthcare & Mental Health, improving access to physical and emotional care", "Education, enabling learning and personal growth through equal opportunities", "Anti-Bullying & Advocacy, building inclusive spaces free from stigma and harm", "Empowerment & Resilience, supporting children to overcome adversity and inspire positive change"] },
-        { p: "We believe every child deserves the chance to Heal • Grow • Inspire." },
+        { p: "We believe every child deserves a world of possibilities." },
       ],
     },
     {
@@ -177,7 +177,7 @@ const TERMS: Doc = {
       body: [
         { p: "For questions or concerns about these Terms and Conditions, please get in touch:" },
         { p: "Email: connect@rehvampfoundation.org · Website: www.rehvampfoundation.org · Address: 11 Old Bond Street, London, England, W1S 4PN, United Kingdom · Phone: +44 7415 999508" },
-        { p: "Together, we can help children Heal • Grow • Inspire." },
+        { p: "Together, we can inspire a world of possibilities." },
       ],
     },
   ],

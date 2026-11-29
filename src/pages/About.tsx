@@ -9,22 +9,22 @@ import { IMG } from "../images";
 const FOCUS = [
   {
     title: "Healthcare & Mental Health",
-    body: "Healing begins with care. We work to improve access to both physical and emotional support, so children feel safe, supported and seen.",
+    body: "Every child deserves access to quality care and emotional support. We work to improve physical and mental wellbeing, ensuring children and young people feel safe, supported and understood.",
     tone: "purple" as const,
   },
   {
     title: "Access to Education",
-    body: "Growth comes through learning. We create opportunities for education, skills and empowerment so that every child can reach their fullest potential.",
+    body: "Education opens a world of possibilities. We work to remove barriers to learning, develop essential skills and create opportunities for every child to realise their full potential.",
     tone: "green" as const,
   },
   {
     title: "Anti-Bullying & Advocacy",
-    body: "Inspiration flourishes in safe spaces. We stand against harassment, discrimination and stigma, fostering environments where children are valued and protected.",
+    body: "Every child deserves to feel safe, respected and valued. We stand against bullying, harassment, discrimination and stigma, championing inclusive environments where young voices are heard and their rights are protected.",
     tone: "purple" as const,
   },
   {
     title: "Empowerment & Resilience",
-    body: "To inspire others, children must first believe in themselves. We nurture confidence, resilience and self-worth so they can rise above adversity and become beacons of hope for others.",
+    body: "Every young person deserves the confidence to shape their own future. We nurture self-belief, resilience and independence, empowering children to navigate challenges, pursue their aspirations and inspire positive change.",
     tone: "green" as const,
   },
 ];
@@ -34,7 +34,7 @@ export default function About() {
     <PageTransition>
       <Seo
         title="About Us"
-        description="Meet REHVAMP Foundation and founder Ishita Gupta, and the focus areas through which we help children and young people heal, grow and inspire."
+        description="Meet REHVAMP Foundation and founder Isdeivsa Isivis, and the focus areas through which we help children and young people realise their full potential."
       />
       <PageHero eyebrow="About Us" title="About Us" tone="ink" />
 
@@ -45,17 +45,19 @@ export default function About() {
             <h2 className="display-lg text-ink">REHVAMP Foundation</h2>
             <div className="mt-5 space-y-4 text-lg text-body">
               <p>
-                REHVAMP Foundation is founded by{" "}
-                <span className="font-semibold text-purple">Ishita Gupta</span>,
+                The REHVAMP Foundation was founded by{" "}
+                <span className="font-semibold text-purple">Isdeivsa Isivis</span>{" "}
                 with a vision to create safe, supportive and empowering
                 environments for children and young people.
               </p>
               <p>
-                At REHVAMP, we believe every child deserves the chance to Heal •
-                Grow • Inspire. To heal from the pain of trauma. To grow through
-                education, care and opportunity. And to inspire not only their own
-                future, but the future of their families, communities and the
-                world.
+                At REHVAMP, we believe that every child deserves a world of
+                possibilities, where their future is not defined by their
+                circumstances. Through compassion, care, education and meaningful
+                opportunities, we strive to help children overcome adversity,
+                discover their strengths and realise their full potential. Our
+                commitment extends beyond individual lives, inspiring positive and
+                lasting change across families, communities and generations.
               </p>
             </div>
           </Reveal>
@@ -93,14 +95,14 @@ export default function About() {
                 into their true potential, and inspire others through their
                 journey.
               </p>
-              <p className="font-semibold text-purple">Ishita Gupta, Founder</p>
+              <p className="font-semibold text-purple">Isdeivsa Isivis, Founder</p>
             </div>
           </Reveal>
           <Reveal delay={0.1}>
             <div className="overflow-hidden rounded-[2rem] shadow-soft">
               <img
                 src={IMG.founder.about}
-                alt="Ishita Gupta, Founder"
+                alt="Isdeivsa Isivis, Founder"
                 className="block h-auto w-full"
               />
             </div>
@@ -163,8 +165,8 @@ export default function About() {
             <div className="pointer-events-none absolute -left-16 -top-16 h-64 w-64 rounded-full bg-green/30 blur-3xl" />
             <h2 className="relative text-white display-md">Join the Cause</h2>
             <p className="relative mx-auto mt-4 max-w-xl text-white/85">
-              Every child deserves the chance to Heal • Grow • Inspire. Join us as
-              a donor, volunteer or partner and help make it possible.
+              Every child deserves a world of possibilities. Join us as a donor,
+              volunteer or partner and help turn those possibilities into reality.
             </p>
             <div className="relative mt-7 flex flex-wrap justify-center gap-3">
               <Link to="/get-involved" className="btn-green">

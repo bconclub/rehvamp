@@ -40,8 +40,8 @@ export default function Home() {
     <PageTransition>
       <Seo
         bareTitle
-        title="REHVAMP Foundation · Heal, Grow, Inspire"
-        description="REHVAMP Foundation creates safe, supportive and empowering environments where children and young people can heal, grow and inspire."
+        title="REHVAMP Foundation · Inspiring A World Of Possibilities"
+        description="REHVAMP Foundation creates safe, supportive and empowering environments where children and young people can realise their full potential."
       />
       {/* 1 - HERO (full-bleed image) */}
       <section className="relative w-full overflow-hidden bg-ink">

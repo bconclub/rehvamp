@@ -9,18 +9,18 @@ import { IMG } from "../images";
 
 const WHY = [
   {
-    title: "Heal",
-    blurb: "Provide hope and restoration to children recovering from hardship.",
+    title: "Include",
+    blurb: "Help create safe, supportive environments where every child feels valued, accepted and empowered.",
     image: IMG.home.heroChildren,
   },
   {
-    title: "Grow",
-    blurb: "Create opportunities for learning, connection and confidence.",
+    title: "Ignite",
+    blurb: "Unlock potential through opportunities for learning, discovery and building confidence.",
     image: IMG.home.classroom,
   },
   {
     title: "Inspire",
-    blurb: "Motivate young people, and each other, toward positive change.",
+    blurb: "Encourage young people to believe in themselves, pursue their aspirations and champion positive change.",
     image: IMG.home.event3,
   },
 ];
@@ -61,7 +61,7 @@ export default function GetInvolved() {
     <PageTransition>
       <Seo
         title="Get Involved"
-        description="Volunteer, partner, fundraise or donate. There are many ways to support REHVAMP Foundation and help children and young people heal, grow and inspire."
+        description="Volunteer, partner, fundraise or donate. There are many ways to support REHVAMP Foundation and help children and young people realise their full potential."
       />
       <PageHero
         title="Get Involved"

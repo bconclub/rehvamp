@@ -49,7 +49,7 @@ export default function Contact() {
       />
       <PageHero
         title="Contact Us"
-        subtitle="Let's heal, grow and inspire together. Questions, partnerships or just a hello, we'd love to hear from you."
+        subtitle="Let's inspire a world of possibilities together. Whether you have a question, an idea for collaboration or simply want to say hello, we'd love to hear from you."
       />
 
       <section className="container-x grid gap-12 py-16 md:py-20 lg:grid-cols-[0.9fr_1.1fr]">

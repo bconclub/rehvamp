@@ -137,9 +137,8 @@ export default function StoryDetail() {
                 to="/get-involved"
                 className="font-semibold text-purple hover:underline"
               >
-                Get involved
-              </Link>{" "}
-              and help us heal, grow and inspire.
+                Get Involved
+              </Link>
             </p>
           </div>
         </Reveal>
