@@ -42,9 +42,9 @@ export default function Blog() {
           >
             <div className="overflow-hidden rounded-2xl">
               <img
-                src={featured.imagePortrait ?? featured.image}
+                src={featured.imageFit === "contain" ? featured.image : featured.imagePortrait ?? featured.image}
                 alt={featured.title}
-                className="h-full min-h-[300px] w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
+                className={`h-full min-h-[300px] w-full transition-transform duration-500 group-hover:scale-105 ${featured.imageFit === "contain" ? "bg-white object-contain" : "object-cover object-top"}`}
               />
             </div>
             <div className="flex flex-col justify-center md:py-6 md:pr-6">
@@ -72,9 +72,9 @@ export default function Blog() {
               >
                 <div className="overflow-hidden rounded-2xl">
                   <img
-                    src={post.imagePortrait ?? post.image}
+                    src={post.imageFit === "contain" ? post.image : post.imagePortrait ?? post.image}
                     alt={post.title}
-                    className="h-56 w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
+                    className={`h-56 w-full transition-transform duration-500 group-hover:scale-105 ${post.imageFit === "contain" ? "bg-white object-contain" : "object-cover object-top"}`}
                   />
                 </div>
                 <h3 className="mt-5 font-display text-2xl leading-tight text-green">

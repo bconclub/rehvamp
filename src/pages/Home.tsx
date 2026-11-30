@@ -348,9 +348,9 @@ export default function Home() {
                 >
                   <div className="overflow-hidden rounded-2xl">
                     <img
-                      src={post.imagePortrait ?? post.image}
+                      src={post.imageFit === "contain" ? post.image : post.imagePortrait ?? post.image}
                       alt={post.title}
-                      className="h-48 w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
+                      className={`h-48 w-full transition-transform duration-500 group-hover:scale-105 ${post.imageFit === "contain" ? "bg-white object-contain" : "object-cover object-top"}`}
                     />
                   </div>
                   <h3 className="mt-5 font-display text-2xl leading-tight text-green">

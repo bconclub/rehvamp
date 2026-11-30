@@ -42,6 +42,8 @@ export const IMG = {
     event: "/images/blog/event.jpg",
     aslani: "/images/blog/dr-alexander-aslani-wide.webp",
     aslaniPortrait: "/images/blog/dr-alexander-aslani-portrait.webp",
+    newChapter: "/images/blog/new-chapter-wide.webp",
+    newChapterPortrait: "/images/blog/new-chapter-portrait.webp",
   },
   gaza: {
     heroBg: "/images/gaza/hero-bg-eagle.webp", // brand eagle backdrop for the hero

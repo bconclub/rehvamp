@@ -216,11 +216,68 @@ export type BlogPost = {
   // Optional portrait cover: used for the mobile header and the blog cards,
   // while `image` (wide) fills the desktop header.
   imagePortrait?: string;
+  // "contain": the cover is a logo, so cards show it whole instead of cropping
+  imageFit?: "contain";
   body: BodyBlock[];
   relatedPage?: { label: string; to: string };
 };
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "a-new-chapter-inspiring-a-world-of-possibilities",
+    title: "A New Chapter for REHVAMP Foundation: Inspiring a World of Possibilities",
+    date: "November 30, 2026",
+    excerpt:
+      "An evolving identity. An enduring purpose. A future without limitations.",
+    tags: ["NewChapter", "InspiringAWorldOfPossibilities", "RehvampFoundation"],
+    image: IMG.blog.newChapter,
+    imagePortrait: IMG.blog.newChapterPortrait,
+    imageFit: "contain",
+    body: [
+      { type: "p", text: "Every meaningful journey evolves with time. As we continue to listen, learn and reflect on the needs of the children, young people and communities we serve, our identity must evolve alongside our ambitions." },
+      { type: "p", text: "Today, REHVAMP Foundation is proud to embrace a new chapter in its journey, transitioning from “Heal. Grow. Inspire.” to “Inspiring a World of Possibilities.”" },
+      { type: "p", text: "This evolution represents more than a change in words. It reflects a broader vision, a deeper understanding of our purpose and our unwavering commitment to creating meaningful and lasting change." },
+      { type: "h2", text: "Honouring Our Journey" },
+      { type: "p", text: "Heal. Grow. Inspire. has been an important part of REHVAMP Foundation’s identity. These three words captured our commitment to supporting children through adversity, nurturing their development and encouraging them to become agents of positive change." },
+      { type: "p", text: "They helped shape our narrative and provided a foundation for communicating our work." },
+      { type: "p", text: "However, as our vision continues to evolve, we recognise that the experiences, aspirations and potential of children and young people cannot always be defined through a predetermined journey." },
+      { type: "p", text: "Every child has a unique story. Every young person has different aspirations. Their circumstances may influence their journey, but they should never determine the limits of their future." },
+      { type: "p", text: "Our new identity embraces this understanding." },
+      { type: "h2", text: "Why Inspiring a World of Possibilities?" },
+      { type: "p", text: "At REHVAMP Foundation, we believe that every child deserves the freedom to dream, the opportunity to explore and the support to realise their full potential." },
+      { type: "p", text: "“Inspiring a World of Possibilities” reflects our belief that possibilities should not be limited by financial circumstances, social inequalities, personal challenges or barriers to opportunity." },
+      { type: "p", text: "It is about opening doors where barriers exist, creating spaces where young voices are heard and ensuring that children and young people have the resources, confidence and opportunities to shape their own futures." },
+      { type: "p", text: "Rather than defining what a child's journey should look like, we seek to create environments in which they can discover what is possible for themselves." },
+      { type: "p", text: "Our role is not to determine their destination, but to help ensure that the pathways towards it are accessible." },
+      { type: "h2", text: "An Evolving Identity, An Unchanged Commitment" },
+      { type: "p", text: "While our tagline is changing, the values and purpose at the heart of REHVAMP Foundation remain steadfast." },
+      { type: "p", text: "Our work continues to be guided by four core areas of focus:" },
+      { type: "ul", items: [
+        "Healthcare & Mental Health: Improving access to physical and emotional support, ensuring children and young people feel safe, supported and understood.",
+        "Access to Education: Removing barriers to learning and creating equitable opportunities for children to develop their skills and realise their aspirations.",
+        "Anti-Bullying & Advocacy: Championing dignity, inclusion and protection while amplifying the voices of children and young people.",
+        "Empowerment & Resilience: Nurturing confidence, self-worth and independence, enabling young people to navigate challenges and shape their own futures.",
+      ]},
+      { type: "p", text: "These areas remain central to our mission. Our evolving brand identity allows each of them to stand independently while contributing to a shared vision of a more compassionate, inclusive and equitable world." },
+      { type: "h2", text: "Moving Beyond Limitations" },
+      { type: "p", text: "Inspiring a world of possibilities means recognising potential beyond circumstances." },
+      { type: "p", text: "It means seeing the individual beyond their challenges, the aspirations beyond their barriers and the opportunities beyond their immediate realities." },
+      { type: "p", text: "We believe that children and young people should not be defined solely by the adversity they have experienced, but recognised for their individuality, strengths, aspirations and inherent potential." },
+      { type: "p", text: "Through compassion, advocacy, education and community-driven initiatives, we aim to create meaningful opportunities that extend beyond individual lives and contribute to lasting change across families, communities and generations." },
+      { type: "h2", text: "Creating Possibilities Through Collective Action" },
+      { type: "p", text: "Meaningful transformation cannot happen in isolation. It requires collaboration, compassion and a shared commitment to building a better future." },
+      { type: "p", text: "Every donor, volunteer, educator, advocate, policymaker and partner has a role to play in creating a society where opportunities are accessible and young people feel valued, respected and empowered." },
+      { type: "p", text: "Whether through a contribution, an act of kindness, a partnership or the willingness to advocate for change, each action can help create possibilities that might otherwise remain out of reach." },
+      { type: "p", text: "Our new tagline is therefore not simply a statement of ambition. It is an invitation to everyone who shares our belief in the potential of children and young people." },
+      { type: "h2", text: "Looking Ahead" },
+      { type: "p", text: "As REHVAMP Foundation enters this new chapter, we carry forward the compassion, dedication and purpose that have shaped our journey." },
+      { type: "p", text: "Our evolution honours our beginnings while embracing the possibilities of tomorrow. It gives us the freedom to expand our thinking, strengthen our collaborations and respond to the evolving needs of the communities we serve." },
+      { type: "p", text: "The words may have changed, but our commitment remains the same: to create safe, supportive and empowering environments where every child and young person has the opportunity to realise their full potential." },
+      { type: "p", text: "We invite our supporters, partners and wider community to join us as we continue this journey." },
+      { type: "p", text: "Because every child deserves to dream beyond their circumstances, every young person deserves the opportunity to shape their future, and every act of compassion has the power to make a difference." },
+      { type: "blockquote", text: "Together, we are REHVAMP Foundation.", by: "Inspiring a World of Possibilities" },
+    ],
+  },
   {
     slug: "in-loving-memory-dr-alexander-aslani",
     title: "In Loving Memory of Dr Alexander Aslani",

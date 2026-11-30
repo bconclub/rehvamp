@@ -169,7 +169,7 @@ export default function BlogPost() {
                       <img
                         src={r.imagePortrait ?? r.image}
                         alt=""
-                        className="h-16 w-16 shrink-0 rounded-xl object-cover object-top"
+                        className={`h-16 w-16 shrink-0 rounded-xl ${r.imageFit === "contain" ? "bg-white object-contain" : "object-cover object-top"}`}
                       />
                       <span className="text-sm font-medium text-ink group-hover:text-purple">
                         {r.title}
