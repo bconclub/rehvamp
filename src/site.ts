@@ -5,7 +5,7 @@ export const SITE = {
   name: "REHVAMP Foundation",
   tagline: "Inspiring A World Of Possibilities",
   mission:
-    "Creating safe, supportive and empowering environments where children and young people can realise their full potential and embrace a world of possibilities.",
+    "Creating a safe, supportive and empowering world where every child has the opportunity to heal, the support to grow and the inspiration to embrace a future filled with possibilities.",
   email: "connect@rehvampfoundation.org",
   phoneMobile: "+44 7415 999508",
   phoneLandline: "+44 20 7629 4657",
@@ -223,6 +223,47 @@ export type BlogPost = {
 };
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    // Ishita, 14 Dec 2026 16:41: "Blog update" (back to Heal. Grow. Inspire.)
+    slug: "back-to-our-roots-heal-grow-inspire",
+    title: "Back to Our Roots: Heal. Grow. Inspire.",
+    date: "December 14, 2026",
+    excerpt:
+      "Rediscovering our purpose. Reaffirming our identity. Remaining true to who we are.",
+    tags: ["HealGrowInspire", "BackToOurRoots", "RehvampFoundation"],
+    image: IMG.blog.newChapter,
+    imagePortrait: IMG.blog.newChapterPortrait,
+    imageFit: "contain",
+    body: [
+      { type: "p", text: "Growth is often associated with moving forward, exploring new directions and embracing change. But sometimes, the most meaningful growth comes from returning to where it all began." },
+      { type: "p", text: "At REHVAMP Foundation, we are returning to our roots — not because we have stopped evolving, but because we recognise the importance of remaining anchored in the very purpose that inspired our existence." },
+      { type: "p", text: "Three simple yet powerful words lie at the heart of our identity:" },
+      { type: "blockquote", text: "Heal. Grow. Inspire." },
+      { type: "p", text: "These words are more than a tagline. They represent our values, our vision and our unwavering commitment to children and young people." },
+      { type: "h2", text: "Heal: Creating the Foundations for Hope" },
+      { type: "p", text: "Every child deserves to feel safe, valued, heard and supported. We recognise that adversity, inequality and challenging life circumstances can have a profound impact on a child's emotional, social and personal development." },
+      { type: "p", text: "Healing begins with compassion, understanding and the creation of environments where children and young people feel protected, accepted and empowered to overcome the challenges they face." },
+      { type: "h2", text: "Grow: Nurturing Potential" },
+      { type: "p", text: "Every child carries within them unique strengths, talents and possibilities. Our responsibility is to help create the conditions in which these can flourish." },
+      { type: "p", text: "Through education, care, advocacy and meaningful opportunities, we seek to nurture confidence, strengthen resilience and empower children and young people to shape their own futures." },
+      { type: "p", text: "We believe that a child's future should be defined by their potential, not their circumstances." },
+      { type: "h2", text: "Inspire: Creating a World of Possibilities" },
+      { type: "p", text: "Inspiration has the power to transform perspectives, ignite aspirations and create lasting change." },
+      { type: "p", text: "We want children and young people to believe in themselves, recognise their worth and embrace the possibilities that lie ahead. Equally, we hope to inspire individuals, communities and organisations to come together in building a more compassionate, inclusive and equitable world." },
+      { type: "h2", text: "Returning to Our Roots — and Staying Rooted" },
+      { type: "p", text: "As organisations evolve, there can be a temptation to continually redefine their identity in pursuit of growth. Yet evolution does not always require reinvention." },
+      { type: "p", text: "For REHVAMP Foundation, returning to our roots is a conscious decision to reaffirm who we are, what we stand for and why our work matters." },
+      { type: "p", text: "We are not returning to our roots as a temporary reflection or a passing chapter in our journey. We are choosing to remain rooted in our founding purpose, allowing it to guide every decision, initiative, partnership and aspiration." },
+      { type: "p", text: "Our approaches may evolve. Our reach may expand. Our initiatives may grow. But the heart of REHVAMP Foundation will remain unchanged." },
+      { type: "p", text: "We will continue to embrace innovation without losing our identity, pursue growth without compromising our values and welcome new possibilities without forgetting our purpose." },
+      { type: "h2", text: "Inspiring a World of Possibilities" },
+      { type: "p", text: "Our vision remains clear: to create a world where every child has the opportunity to heal, the support to grow and the inspiration to build a future filled with possibilities." },
+      { type: "p", text: "Returning to our roots is not a step backwards. It is a commitment to moving forward with greater clarity, authenticity and purpose." },
+      { type: "p", text: "Because true growth is not about becoming something entirely different. It is about becoming more deeply aligned with who we are and what we believe in." },
+      { type: "p", text: "Our roots are not simply where our story began. They are where our identity belongs, where our purpose lives and where our future will continue to grow." },
+      { type: "blockquote", text: "Rooted in compassion. Guided by purpose. Committed to possibility." },
+    ],
+  },
   {
     slug: "a-new-chapter-inspiring-a-world-of-possibilities",
     title: "A New Chapter for REHVAMP Foundation: Inspiring a World of Possibilities",

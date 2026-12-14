@@ -11,9 +11,6 @@ import { useContent } from "../store";
 import { IMG } from "../images";
 
 const VIMEO_ID = "1200983875";
-// Ishita: cut the video at "let's break the scroll together" (drops the
-// Heal · Grow · Inspire ending that follows at 2:56.7).
-const VIMEO_END = 176.6;
 
 const BE_THE_CHANGE = [
   {
@@ -58,18 +55,17 @@ export default function Home() {
         />
       </section>
 
-      {/* 2 - INSPIRING A WORLD OF POSSIBILITIES heading band (client copy, Nov 2026) */}
+      {/* 2 - HEAL. GROW. INSPIRE. heading band (Ishita, 14 Dec 2026: back to the original mantra) */}
       <section className="bg-purple-50">
         <div className="container-x py-16 text-center md:py-24">
           <Reveal>
             <h1 className="display-xl text-purple">
-              INSPIRING A WORLD
-              <br />
-              OF POSSIBILITIES
+              HEAL. GROW. INSPIRE.
             </h1>
             <p className="mx-auto mt-6 max-w-2xl text-lg text-body">
               At REHVAMP Foundation, we create safe, supportive and empowering
-              environments where children and young people can realise their
+              environments where children and young people can heal from
+              adversity, grow with confidence and feel inspired to realise their
               full potential.
             </p>
           </Reveal>
@@ -135,29 +131,38 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 4 - Every Child Deserves a World of Possibilities (client copy, Nov 2026) */}
+      {/* 4 - Inspiring a World of Possibilities (Ishita, 14 Dec 2026) */}
       <section className="bg-purple-50 pb-20">
         <div className="container-x grid gap-10 lg:grid-cols-[0.9fr_1.1fr]">
           <Reveal>
             <h2 className="display-lg text-purple">
-              Every Child Deserves a World of Possibilities
+              Inspiring a World of Possibilities
             </h2>
           </Reveal>
           <Reveal delay={0.1}>
             <div className="space-y-4 text-lg text-body">
               <p>
-                REHVAMP Foundation is dedicated to creating safe, supportive and
-                empowering environments for children and young people.
+                At REHVAMP Foundation, we are dedicated to creating safe,
+                nurturing and empowering environments where children and young
+                people can heal, grow and thrive.
               </p>
               <p>
                 We believe that no child's future should be defined by their
                 circumstances. Every child deserves access to care, education,
-                protection and opportunities to realise their full potential.
+                protection and meaningful opportunities to discover their
+                strengths, embrace their individuality and realise their full
+                potential.
               </p>
               <p>
                 Through compassion, advocacy and community-driven initiatives, we
-                work to remove barriers, strengthen resilience and empower the
-                next generation to build brighter futures.
+                work to remove barriers, foster resilience and inspire the next
+                generation to build brighter futures for themselves and their
+                communities.
+              </p>
+              <p>
+                Together, we are creating a world where every child has the
+                opportunity to heal, the support to grow and the inspiration to
+                embrace a future filled with possibilities.
               </p>
             </div>
           </Reveal>
@@ -252,7 +257,6 @@ export default function Home() {
             <div className="rounded-3xl bg-purple-100/20 p-1 shadow-[0_24px_70px_rgba(28,6,64,0.45),0_0_38px_rgba(184,100,255,0.55)] ring-2 ring-purple-200/55">
               <VimeoPlayer
                 id={VIMEO_ID}
-                end={VIMEO_END}
                 poster={IMG.home.doomScrollingCover}
                 className="aspect-[9/16] rounded-[1.35rem] shadow-card"
               />
@@ -263,7 +267,6 @@ export default function Home() {
             <div className="rounded-3xl bg-purple-100/20 p-1 shadow-[0_24px_70px_rgba(28,6,64,0.45),0_0_38px_rgba(184,100,255,0.55)] ring-2 ring-purple-200/55">
               <VimeoPlayer
                 id={VIMEO_ID}
-                end={VIMEO_END}
                 poster={IMG.home.togetherThumbnail}
                 className="aspect-video rounded-[1.35rem] shadow-card"
               />

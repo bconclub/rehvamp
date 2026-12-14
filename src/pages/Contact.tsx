@@ -49,7 +49,8 @@ export default function Contact() {
       />
       <PageHero
         title="Contact Us"
-        subtitle="Let's inspire a world of possibilities together. Whether you have a question, an idea for collaboration or simply want to say hello, we'd love to hear from you."
+        subtitle="Meaningful change begins with a connection. Whether you are looking to collaborate, support our mission or learn more about our work, we welcome the opportunity to connect with you."
+        subtitle2="Together, we can help children and young people heal from adversity, grow with confidence and inspire a world of possibilities for generations to come."
       />
 
       <section className="container-x grid gap-12 py-16 md:py-20 lg:grid-cols-[0.9fr_1.1fr]">

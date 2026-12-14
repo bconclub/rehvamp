@@ -4,11 +4,13 @@ export default function PageHero({
   eyebrow,
   title,
   subtitle,
+  subtitle2,
   tone = "teal",
 }: {
   eyebrow?: string;
   title: string;
   subtitle?: string;
+  subtitle2?: string; // optional second paragraph (Contact, Dec 2026)
   tone?: "teal" | "ink" | "green";
 }) {
   const bg =
@@ -48,6 +50,16 @@ export default function PageHero({
             className={`mx-auto mt-5 max-w-2xl text-lg ${tone === "ink" ? "text-white/80" : "text-body"}`}
           >
             {subtitle}
+          </motion.p>
+        )}
+        {subtitle2 && (
+          <motion.p
+            initial={{ opacity: 0, y: 16 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.16 }}
+            className={`mx-auto mt-4 max-w-2xl text-lg ${tone === "ink" ? "text-white/80" : "text-body"}`}
+          >
+            {subtitle2}
           </motion.p>
         )}
       </div>

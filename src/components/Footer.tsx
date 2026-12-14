@@ -1,11 +1,14 @@
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { SITE } from "../site";
 import { XLogo, Mail, Phone, Pin, Arrow } from "./Icons";
 
 export default function Footer() {
+  // Get Involved has its own "Together, we REHVAMP the future" box, so the strip is hidden there (Ishita, 14 Dec 2026)
+  const hideCta = useLocation().pathname.replace(/\/$/, "") === "/get-involved";
   return (
-    <footer className="mt-24 bg-purple-700 text-white/80">
+    <footer className={`bg-purple-700 text-white/80 ${hideCta ? "pt-16" : "mt-24"}`}>
       {/* CTA strip */}
+      {!hideCta && (
       <div className="container-x">
         <div className="-mt-16 mb-16 rounded-3xl bg-gradient-to-br from-teal to-teal-600 px-8 py-12 text-center shadow-card md:px-16 md:py-16">
           <p className="eyebrow justify-center text-white/80">
@@ -28,6 +31,7 @@ export default function Footer() {
           </div>
         </div>
       </div>
+      )}
 
       <div className="container-x grid gap-12 pb-12 md:grid-cols-[1.3fr_1fr_1fr]">
         <div>

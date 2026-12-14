@@ -121,7 +121,7 @@ export default function GetInvolved() {
         </div>
       </section>
 
-      {/* CTA */}
+      {/* CTA: the only "Together, we REHVAMP the future" box on this page; the footer one is hidden here (Ishita, 14 Dec 2026) */}
       <section className="container-x py-16 md:py-20">
         <Reveal>
           <div className="relative overflow-hidden rounded-[2rem] bg-purple px-8 py-14 text-center text-white md:px-16">
@@ -135,7 +135,7 @@ export default function GetInvolved() {
             </p>
             <div className="relative mt-7 flex flex-wrap justify-center gap-3">
               <Link to="/contact" className="btn-green">
-                Join as a Volunteer <Arrow className="h-4 w-4" />
+                Become a Volunteer <Arrow className="h-4 w-4" />
               </Link>
               <Link to="/contact" className="btn-ghost-white">
                 Become a Partner
