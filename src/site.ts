@@ -231,8 +231,8 @@ export const BLOG_POSTS: BlogPost[] = [
     excerpt:
       "Rediscovering our purpose. Reaffirming our identity. Remaining true to who we are.",
     tags: ["HealGrowInspire", "BackToOurRoots", "RehvampFoundation"],
-    image: IMG.blog.newChapter,
-    imagePortrait: IMG.blog.newChapterPortrait,
+    image: IMG.blog.backToRoots,
+    imagePortrait: IMG.blog.backToRootsPortrait,
     imageFit: "contain",
     body: [
       { type: "p", text: "Growth is often associated with moving forward, exploring new directions and embracing change. But sometimes, the most meaningful growth comes from returning to where it all began." },

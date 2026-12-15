@@ -44,6 +44,8 @@ export const IMG = {
     aslaniPortrait: "/images/blog/dr-alexander-aslani-portrait.webp",
     newChapter: "/images/blog/new-chapter-wide.webp",
     newChapterPortrait: "/images/blog/new-chapter-portrait.webp",
+    backToRoots: "/images/blog/back-to-roots-wide.webp", // Ishita 14 Dec 18:07: logo with Heal Grow Inspire
+    backToRootsPortrait: "/images/blog/back-to-roots-portrait.webp",
   },
   gaza: {
     heroBg: "/images/gaza/hero-bg-eagle.webp", // brand eagle backdrop for the hero
